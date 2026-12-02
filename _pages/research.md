@@ -8,7 +8,7 @@ nav_order: 2
 
 ## FwCC: FRB–w Cross-Correlation Pipeline
 
-**Status:** Manuscript submitted to The Astrophysical Journal (September 2026)
+**Status:** Manuscript submitted to Monthly Notices of the Royal Astronomical Society (MNRAS) (December 2026)
 
 ### Overview
 
@@ -43,7 +43,7 @@ The pipeline has been validated on **five end-to-end mock catalogues** built fro
 
 ### Resources
 
-- **Paper:** Submitted to ApJ (preprint coming soon on arXiv)
+- **Paper:** Submitted to MNRAS (preprint coming soon on arXiv)
 - **Code:** [github.com/AntonPushkin260/fwcc-analysis](https://github.com/AntonPushkin260/fwcc-analysis)
 - **DOI:** [10.5281/zenodo.22725659](https://doi.org/10.5281/zenodo.22725659)
 
