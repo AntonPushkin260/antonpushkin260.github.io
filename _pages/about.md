@@ -6,7 +6,7 @@ subtitle: Independent Researcher in Cosmology
 
 profile:
   align: right
-  image: prof_pic.jpg
+  #image: prof_pic.jpg
   image_circular: false
 
 news: true
