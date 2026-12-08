@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Roadmap to FwCC v3.0.0: Modular Architecture and Enhanced Cosmological Inference"
-date: 2026-12-20
+date: 2026-12-08
 description: Announcing the upcoming major release of the FwCC pipeline, featuring PyPI packaging, modular API, and optimized systematics control for future FRB surveys.
 tags: [cosmology, frb, open-science, software]
 categories: [blog, updates, code]
