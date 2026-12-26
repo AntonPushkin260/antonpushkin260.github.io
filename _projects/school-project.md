@@ -1,9 +1,13 @@
 ---
-layout: default
+layout: page
 title: Intelligent Automated Warehouse Storage System
+description: >
+  Development of a hardware and software complex for smart automated warehouse storage.
+img: 
+category: school 
 ---
 
-# 🚧 Intelligent Automated Warehouse Storage System: In Progress
+# Intelligent Automated Warehouse Storage System: In Progress
 
 Currently, I am working on my school project: developing an **Intelligent Automated Warehouse Storage System**.
 
