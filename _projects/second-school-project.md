@@ -1,9 +1,13 @@
 ---
-layout: default
+layout: page
 title: Calculation of Strength for Elements of Relativistic Systems and Accelerators based on the Born Rigidity Model
+description: >
+  Investigating structural integrity under extreme relativistic accelerations and developing a computational tool to simulate mechanical stress and material rupture based on the Born rigidity model.
+img: 
+category: school
 ---
 
-# 🚧 Calculation of Strength for Elements of Relativistic Systems and Accelerators based on the Born Rigidity Model: In Progress
+# Calculation of Strength for Elements of Relativistic Systems and Accelerators based on the Born Rigidity Model: In Progress
 
 I am currently working on my second school project titled:  
 **"Calculation of Strength for Elements of Relativistic Systems and Accelerators based on the Born Rigidity Model"**.
