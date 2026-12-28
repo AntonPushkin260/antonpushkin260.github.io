@@ -35,7 +35,7 @@ toc:
   **Research Experience**
   
   **Independent Researcher**  
-  *Fast Radio Bursts as a Probe of Large-Scale Structure: From the "Missing Baryons" Problem to Cross-Correlation Methods* | *2025 – Present*  
+  *Fast Radio Bursts as a Probe of Large-Scale Structure: FwCC* | *2025 – Present*  
   - Investigated the "missing baryons" problem (40–50% of baryonic matter) using Fast Radio Bursts (FRBs) as probes of the Warm-Hot Intergalactic Medium (WHIM).
   - Developed and applied a cross-correlation pipeline (FwCC) to analyze the angular cross-spectrum between FRB Dispersion Measure (DM) and galaxy density fields, bypassing the need for individual FRB redshifts.
   - Processed observational data from 4,450 CHIME FRBs cross-correlated with DESI DR1 (BGS + LRG) catalogs, yielding results ($f_{\text{IGM}} = 0.69 \pm 0.06$) consistent with the $\Lambda$CDM model.
