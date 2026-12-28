@@ -8,8 +8,7 @@ description: Academic curriculum vitae
 toc:
   sidebar: left
 ---
-
-<div class="cv">
+<div class="cv" markdown="1">
   <div class="contact-info">
     <p><i class="fas fa-user"></i> Anton Pushkin</p>
     <p><i class="fas fa-map-marker-alt"></i> Moscow, Russia</p>
