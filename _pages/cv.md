@@ -18,11 +18,13 @@ toc:
   <hr>
 
   **Summary**
+  
   High school researcher with a strong foundation in theoretical physics, computational cosmology, and hardware-software engineering. Experienced in applying special relativity to material stress analysis and utilizing statistical cross-correlation methods to probe large-scale cosmic structure using Fast Radio Bursts (FRBs).
 
   <hr>
 
   **Education**
+  
   **School No. 1409** | Moscow, Russia  
   *High School Diploma (Expected 2028)*  
   - Current Grade: 10th Grade (as of 2026)  
@@ -31,6 +33,7 @@ toc:
   <hr>
 
   **Research Experience**
+  
   **Independent Researcher**  
   *Fast Radio Bursts as a Probe of Large-Scale Structure: From the "Missing Baryons" Problem to Cross-Correlation Methods* | *2025 – Present*  
   - Investigated the "missing baryons" problem (40–50% of baryonic matter) using Fast Radio Bursts (FRBs) as probes of the Warm-Hot Intergalactic Medium (WHIM).
@@ -47,6 +50,7 @@ toc:
   <hr>
 
   **Engineering & Development Projects**
+  
   **Lead Researcher**  
   *Intelligent Automated Warehouse Storage System* | *In Progress*  
   - Designing and building a hardware-software complex featuring a shelving unit with multiple storage cells of varying sizes.
@@ -56,6 +60,7 @@ toc:
   <hr>
 
   **Conferences & Presentations**
+  
   **Conference "Particle Physics and Cosmology 2026"**  
   *HSE University (НИУ ВШЭ)*, Moscow, Russia | *2026*  
   - **Poster Presentation:** *"Fast Radio Bursts as a Probe of Large-Scale Structure: From the 'Missing Baryons' Problem to Cross-Correlation Methods"*
