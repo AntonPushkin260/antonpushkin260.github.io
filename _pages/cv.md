@@ -24,7 +24,7 @@ toc:
   <hr>
 
   ### Education
-  **GBOU School No. 1409** | Moscow, Russia  
+  **School No. 1409** | Moscow, Russia  
   *High School Diploma (Expected 2028)*  
   - Current Grade: 10th Grade (as of 2026)  
   - Focus: Advanced Mathematics, Physics, and Computer Science.
